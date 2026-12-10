@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digitale Rezeption · Nicole Schmidt</title>
+<meta name="description" content="Projektvorschau für einen Freizeitbetrieb auf Bali mit mehrsprachigem Gästechat, Backoffice und Team-App.">
+<meta name="theme-color" content="#171b19">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#171b19;color:#f8f4eb;font:1rem/1.6 system-ui,sans-serif}
+  .wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+  header{border-bottom:1px solid #3a413b}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:18px}
+  a{color:inherit;text-underline-offset:4px}
+  a:focus-visible{outline:2px solid #ffac7d;outline-offset:5px}
+  header a{font-size:.9rem}
+  main{padding-block:clamp(40px,7vw,86px)}
+  .intro{max-width:780px;margin-bottom:36px}
+  .label{color:#ffac7d;font-weight:650;margin:0}
+  h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+  h1{font-size:clamp(3rem,8vw,6rem);letter-spacing:-.065em;margin:.15em 0 .25em}
+  h2{font-size:clamp(1.65rem,3vw,2.4rem)}
+  .intro p:last-child{font-size:clamp(1.05rem,2vw,1.3rem)}
+  .intro p:last-child,.feature p,.note{color:#cbd1c8}
+  .features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .feature{display:flex;flex-direction:column;border:1px solid #3a413b;border-radius:20px;background:#232925}
+  .feature .preview{display:grid;place-items:center;overflow:hidden;aspect-ratio:16/11;background:#303632;border-radius:19px 19px 0 0}
+  .feature img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .28s ease}
+  .feature .preview:hover img{transform:scale(1.035)}
+  .copy{padding:22px}
+  .feature p{margin:12px 0 0}
+  .note{margin:22px 0 0;font-size:.9rem}
+  @media(max-width:760px){.features{grid-template-columns:1fr}.feature .preview{max-height:340px}}
+  @media(prefers-reduced-motion:reduce){.feature img{transition:none}.feature .preview:hover img{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="../index.html#projekte">← Zum Portfolio</a>
+    <a href="../va/#projekte">Zur VA-Projektübersicht</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <p class="label">Projektvorschau · Angebot und Konzept</p>
+    <h1>Digitale Rezeption</h1>
+    <p>Ein Konzept für einen Freizeitbetrieb auf Bali. Der Chat beantwortet Gästefragen, das Backoffice bündelt den Buchungsbetrieb und das Team kann unterwegs übernehmen.</p>
+  </div>
+  <div class="features">
+    <article class="feature">
+      <a class="preview" href="../assets/img/projekte/digitale-rezeption-gaestechat.webp" aria-label="Gästechat groß ansehen">
+        <img src="../assets/img/projekte/digitale-rezeption-gaestechat.webp" width="1440" height="900" alt="Website mit eingeblendetem Chatfenster">
+      </a>
+      <div class="copy">
+        <h2>KI-Gästechat</h2>
+        <p>Beantwortet Fragen zu Preisen und freien Terminen rund um die Uhr in der Sprache des Gastes.</p>
+      </div>
+    </article>
+    <article class="feature">
+      <a class="preview" href="../assets/img/projekte/digitale-rezeption-backoffice.webp" aria-label="Backoffice groß ansehen">
+        <img src="../assets/img/projekte/digitale-rezeption-backoffice.webp" width="1440" height="900" alt="Backoffice mit Buchungen, Zahlungen und einer Trendansicht">
+      </a>
+      <div class="copy">
+        <h2>Backoffice</h2>
+        <p>Bündelt Buchungen, Zahlungen, Rabatte, Chats und Kennzahlen in einer Übersicht.</p>
+      </div>
+    </article>
+    <article class="feature">
+      <a class="preview" href="../assets/img/projekte/digitale-rezeption-team-app.webp" aria-label="Team-App groß ansehen">
+        <img src="../assets/img/projekte/digitale-rezeption-team-app.webp" width="800" height="500" alt="Team-App-Posteingang mit dem Hinweis, dass ein Gast Hilfe braucht">
+      </a>
+      <div class="copy">
+        <h2>Team-App</h2>
+        <p>Zeigt Chats und Termine auf dem Smartphone und benachrichtigt das Team, wenn ein Gast persönliche Hilfe braucht.</p>
+      </div>
+    </article>
+  </div>
+  <p class="note">Ansichten aus der Originalpräsentation mit anonymisierten Angaben. Das Backoffice zeigt Beispieldaten. Die Bilder lassen sich einzeln öffnen.</p>
+</main>
+</body>
+</html>
